@@ -15,9 +15,7 @@ export const projects = [
                 paragraphs: [loremIpsum],
                 isPlaceholder: true,
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/kopie-van-clem",
+        ]
     },
     {
         slug: "clem",
@@ -32,9 +30,7 @@ export const projects = [
                 paragraphs: [loremIpsum],
                 isPlaceholder: true,
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/kopie-van-hellbreach-vegas",
+        ]
     },
     {
         slug: "dead-season",
@@ -58,9 +54,7 @@ export const projects = [
                     "I also created surveys for closed beta testing. The developer wanted feedback from players as well as the internal team, so I made sure the questions covered game flow, item-drop chance, and level fairness.",
                 ],
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/kopie-van-monster-run",
+        ]
     },
     {
         slug: "global-game-jam-2023",
@@ -91,9 +85,7 @@ export const projects = [
                     "I learned how to use my skills effectively within a limited time frame. With only 48 hours, the team had to quickly agree on an idea, implement it, and polish the game. I joined the jam because I wanted to keep improving my programming skills.",
                 ],
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/kopie-van-project-game-development-j-2",
+        ]
     },
     {
         slug: "global-game-jam-2025",
@@ -116,9 +108,7 @@ export const projects = [
                 paragraphs: [loremIpsum],
                 isPlaceholder: true,
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/kopie-van-global-game-jam-2023",
+        ]
     },
     {
         slug: "hellbreach-vegas",
@@ -133,9 +123,7 @@ export const projects = [
                 paragraphs: [loremIpsum],
                 isPlaceholder: true,
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/kopie-van-land-of-the-vikings",
+        ]
     },
     {
         slug: "internet-of-things-arcade",
@@ -165,9 +153,7 @@ export const projects = [
                     "We tested different menu designs and chose to take inspiration from the Nintendo Switch and PlayStation 4 interfaces.",
                 ],
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/kopie-van-project-game-development-j-1",
+        ]
     },
     {
         slug: "land-of-the-vikings",
@@ -182,9 +168,7 @@ export const projects = [
                 paragraphs: [loremIpsum],
                 isPlaceholder: true,
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/kopie-van-minicology",
+        ]
     },
     {
         slug: "minicology",
@@ -199,9 +183,7 @@ export const projects = [
                 paragraphs: [loremIpsum],
                 isPlaceholder: true,
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/kopie-van-railroad-corp",
+        ]
     },
     {
         slug: "monster-run",
@@ -231,9 +213,7 @@ export const projects = [
                     "I playtested the game to help balance its core gameplay loop, which is especially important in a roguelike that people may play repeatedly. I also proposed player abilities that were implemented in the game.",
                 ],
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/kopie-van-second-sun",
+        ]
     },
     {
         slug: "year-2-tower-defense",
@@ -257,9 +237,7 @@ export const projects = [
                     "I learned that a strategy game needs extensive testing and balancing. Our units had many parameters, including health, damage, and speed, which had to be checked against one another. We used tools such as Machinations.io to find problems in the unit economy. Balancing is a part of design I will pay closer attention to in future projects.",
                 ],
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/project-game-development-jaar-2",
+        ]
     },
     {
         slug: "year-3-first-person-arena-shooter",
@@ -290,9 +268,7 @@ export const projects = [
                     "I learned how to use and balance different feedback loops. Because the game can continue indefinitely, we had to keep players engaged by making them feel stronger with each wave without letting the game become too easy or boring. Enemy waves acted as a negative feedback loop, while killstreaks and weapon types acted as positive feedback loops.",
                 ],
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/kopie-van-project-game-development-j",
+        ]
     },
     {
         slug: "railroad-corp",
@@ -314,9 +290,7 @@ export const projects = [
                 paragraphs: [loremIpsum],
                 isPlaceholder: true,
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/kopie-van-dead-season",
+        ]
     },
     {
         slug: "second-sun",
@@ -341,9 +315,7 @@ export const projects = [
                     "I gave feedback on game balance and user experience, repeatedly playing procedurally generated levels to find unusual layouts and improve loot distribution. I also focused on the leveling, perk, and attribute systems, and on making UI elements clearer and player actions more responsive. I reported bugs throughout testing.",
                 ],
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/kopie-van-project-game-development-j-3",
+        ]
     },
     {
         slug: "gameplay-engineering-group-project",
@@ -362,9 +334,7 @@ export const projects = [
                 paragraphs: [loremIpsum],
                 isPlaceholder: true,
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/kopie-van-gameplay-engineering-indivi",
+        ]
     },
     {
         slug: "dnd-campaigns",
@@ -378,9 +348,7 @@ export const projects = [
                 paragraphs: [loremIpsum],
                 isPlaceholder: true,
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/unfinished-school-project",
+        ]
     },
     {
         slug: "self-created-mods",
@@ -394,8 +362,6 @@ export const projects = [
                 paragraphs: [loremIpsum],
                 isPlaceholder: true,
             },
-        ],
-        sourceUrl:
-            "https://siemwesseling.wixsite.com/siem/self-created-mods",
+        ]
     },
 ];

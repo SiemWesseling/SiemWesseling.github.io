@@ -35,10 +35,12 @@ function SiteHeader() {
                     Siem Wesseling
                 </a>
                 <nav className="main-nav" aria-label="Main navigation">
-                    <a href="index.html#about">About</a>
-                    <a href="index.html#skills">Skills</a>
-                    <a href="projects.html#/">Projects</a>
-                    <a href="index.html#contact">Contact</a>
+                    <a href="about.html">• About</a>
+                    <a href="projects.html#">Projects</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="resume.html">Resume</a>
+                    <a href="aiusage.html">AI Usage</a>
+                    <a href="contact.html">Contact •</a>
                 </nav>
             </div>
         </header>
@@ -85,7 +87,7 @@ function ProjectCard({ project }) {
                         {project.subtitle}
                     </p>
                 )}
-                <p>{project.description}</p>
+                {/* <p>{project.description}</p> */}
             </div>
         </Link>
     );
