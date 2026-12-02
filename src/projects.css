@@ -1,0 +1,199 @@
+#projects-app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#projects-app > main,
+#projects-app > section {
+    width: 100%;
+}
+
+#projects-app > .site-footer {
+    margin-top: auto;
+}
+
+.react-project-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+}
+
+.react-project-filters a {
+    padding: 0.55rem 0.9rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--muted);
+}
+
+.react-project-filters a:hover,
+.react-project-filters a:focus-visible,
+.react-project-filters a[aria-current="page"] {
+    border-color: rgba(125, 211, 252, 0.45);
+    color: var(--accent);
+}
+
+.react-project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.react-project-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--panel);
+    box-shadow: var(--shadow);
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.react-project-card:hover,
+.react-project-card:focus-visible {
+    transform: translateY(-4px);
+    border-color: rgba(125, 211, 252, 0.45);
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.38);
+}
+
+.react-project-card-image {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.react-project-card-image--empty {
+    background:
+        radial-gradient(
+            circle at 75% 25%,
+            rgba(125, 211, 252, 0.18),
+            transparent 40%
+        ),
+        linear-gradient(135deg, var(--panel-alt), var(--bg-soft));
+}
+
+.react-project-card-content {
+    flex: 1;
+    padding: 1.35rem;
+}
+
+.react-project-card-content .tag {
+    margin-bottom: 0.8rem;
+}
+
+.react-project-card h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.25rem;
+    line-height: 1.3;
+}
+
+.react-project-card p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.react-project-card .react-project-subtitle {
+    margin-bottom: 0.6rem;
+    color: var(--accent);
+}
+
+.react-project-detail {
+    flex: 1;
+    padding-top: 3rem;
+    padding-bottom: 4rem;
+}
+
+.react-project-detail-header {
+    max-width: 760px;
+    padding: 2rem 0;
+}
+
+.react-project-detail-header h1 {
+    margin-bottom: 0.6rem;
+}
+
+.react-project-detail-subtitle {
+    margin-bottom: 1rem;
+    color: var(--accent);
+    font-size: 1.2rem;
+}
+
+.react-project-hero-image {
+    width: 100%;
+    max-height: 620px;
+    margin: 0 0 3rem;
+    object-fit: cover;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--panel);
+    box-shadow: var(--shadow);
+}
+
+.react-project-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+}
+
+.react-project-content {
+    max-width: 75ch;
+}
+
+.react-project-content section + section {
+    margin-top: 2.5rem;
+}
+
+.react-project-content h2 {
+    margin-bottom: 0.8rem;
+    font-size: 1.6rem;
+}
+
+.react-project-content p {
+    color: var(--muted);
+}
+
+.react-project-placeholder {
+    color: var(--accent) !important;
+    font-size: 0.85rem;
+    font-style: italic;
+}
+
+.react-project-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.react-project-gallery img {
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.react-project-not-found {
+    flex: 1;
+    padding-top: 6rem;
+}
+
+@media (max-width: 810px) {
+    .react-project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .react-project-grid,
+    .react-project-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .react-project-detail {
+        padding-top: 2rem;
+    }
+}
