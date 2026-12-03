@@ -1,4 +1,4 @@
-import { projects } from "./data/projects";
+import { projects } from "./data/projects.js";
 
 const track =  document.querySelector(".featured-gallery .gallery-track");
 
@@ -15,34 +15,40 @@ function shuffle(items) {
 
 if (track) {
     // Skip the records that are still placeholder Lorem Ipsum
-    const readyProjects = projects.filter(
-        (project) => !project.descriptionIsPlaceholder,
+    const featuredProjects = shuffle(
+        projects.filter((project) => !project.descriptionIsPlaceholder),
     );
 
-    track.replaceChildren(
-        ...shuffle(readyProjects).map((project) => {
-            const card = document.createElement("a");
-            card.ClassName = "project-card featured-card";
-            card.href = `projects.html#/project/${project.slug}`;
+    const cards = featuredProjects.map((project) => {
+        const card = document.createElement("a");
+        card.className = "project-card featured-card";
+        card.href = `projects.html#/project/${project.slug}`;
+
+        if (project.image) {
             card.style.setProperty(
                 "--project-image",
-                project.image ? `url("${project.image}")` : "none",
+                `url("${project.image}")`,
             );
+        }
 
-            const tag = document.createElement("span");
-            tag.className = "tag";
-            tag.textContent = project.category;
+        const tag = document.createElement("span");
+        tag.className = "tag";
+        tag.textContent = project.category;
 
-            const content = document.createElement("div");
-            content.className = "project-card-content";
+        const content = document.createElement("div");
+        content.className = "project-card-content";
 
-            const title = document.createElement("h4");
-            title.textContent = project.title;
+        const title = document.createElement("h4");
+        title.textContent = project.title;
 
-            content.append(title);
-            card.append(tag, content);
+        const description = document.createElement("p");
+        //description.textContent = project.description;
 
-            return card;
-        }),
-    );
+        content.append(title, description);
+        card.append(tag, content);
+
+        return card;
+    });
+
+    track.replaceChildren(...cards);
 }

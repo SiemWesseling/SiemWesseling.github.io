@@ -16,7 +16,11 @@ galleries.forEach((gallery) => {
             return track.clientWidth;
         }
 
-        return card.getBoundingClientRect().width + 24;
+        const cardWidth = card.getBoundingClientRect().width;
+        const gap = Number.parseFloat(window.getComputedStyle(track).columnGap) || 0;
+        const cardsPerClick = 3;
+
+        return cardWidth * cardsPerClick + gap * (cardsPerClick - 1);
     };
 
     previousButton.addEventListener("click", () => {
